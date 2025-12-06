@@ -1,13 +1,12 @@
 "use client";
+import Link from "next/link";
+
 const ProductsList = () => {
   return (
     <div>
-      <button
-        onClick={() => (window.location.href = "/products")}
-        className="cursor-pointer bg-blue-700 text-white px-4 py-2"
-      >
-        Go To Products
-      </button>
+      <Link href="/products" className="btn btn-primary">
+        Go to products
+      </Link>
     </div>
   );
 };
